@@ -1,0 +1,51 @@
+invoice_id,client_name,issue_date,amount,currency,status
+INV-0001,Alves e Filhos,2026-01-17,32151.63,BRL,pending
+INV-0002,Câmara Carvalho e Filhos,2025-12-31,1738.03,BRL,pending
+INV-0003,Pastor - ME,2025-12-25,14113.95,BRL,pending
+INV-0004,Borges S.A.,2026-01-13,11548.93,BRL,pending
+INV-0005,Novais S.A.,2026-03-01,36955.33,BRL,pending
+INV-0006,Câmara,2026-02-03,33996.62,BRL,pending
+INV-0007,Abreu,2026-03-05,44662.89,BRL,pending
+INV-0008,Sampaio Lima Ltda.,2026-01-17,4803.47,BRL,pending
+INV-0009,Cunha Teixeira Ltda.,2025-12-31,21385.13,BRL,pending
+INV-0010,Garcia S/A,2026-01-25,1974.96,BRL,pending
+INV-0011,Pereira,2026-01-16,11322.58,BRL,pending
+INV-0012,Siqueira - ME,2026-02-12,25515.09,BRL,pending
+INV-0013,Garcia S/A,2026-02-13,1813.53,BRL,pending
+INV-0014,Pires,2026-02-20,10342.46,BRL,pending
+INV-0015,Oliveira,2026-01-09,32669.28,BRL,pending
+INV-0016,Aparecida e Filhos,2026-01-13,27474.6,BRL,pending
+INV-0017,Barros,2026-03-15,11411.81,BRL,pending
+INV-0018,Brito Garcia Ltda.,2026-02-04,29668.65,BRL,pending
+INV-0019,Castro,2026-01-26,40566.81,BRL,pending
+INV-0020,Costela,2026-02-25,821.69,BRL,pending
+INV-0021,Sampaio,2026-02-26,40388.05,BRL,pending
+INV-0022,Pereira e Filhos,2026-01-07,35057.9,BRL,pending
+INV-0023,Castro Martins - ME,2026-01-17,17342.4,BRL,pending
+INV-0024,Rodrigues Duarte S/A,2026-01-13,8196.24,BRL,pending
+INV-0025,Dias - ME,2026-01-16,47882.05,BRL,pending
+INV-0026,Cunha - EI,2026-03-17,17161.43,BRL,pending
+INV-0027,Cunha,2026-02-23,5090.92,BRL,pending
+INV-0028,Gonçalves,2026-03-17,5287.46,BRL,pending
+INV-0029,Casa Grande,2026-01-16,42450.97,BRL,pending
+INV-0030,da Cruz Souza - EI,2026-02-12,30384.44,BRL,pending
+INV-0031,Souza,2026-02-16,40452.85,BRL,pending
+INV-0032,Pacheco,2026-01-29,36621.72,BRL,pending
+INV-0033,Câmara,2026-01-04,27043.29,BRL,pending
+INV-0034,Borges,2026-03-05,48669.23,BRL,pending
+INV-0035,Camargo S.A.,2026-02-20,19237.45,BRL,pending
+INV-0036,Vieira Rodrigues - ME,2026-02-17,27826.01,BRL,pending
+INV-0037,Gomes - ME,2026-02-17,41555.53,BRL,pending
+INV-0038,Moura,2026-01-15,31116.73,BRL,pending
+INV-0039,Rodrigues e Filhos,2026-01-02,43154.49,BRL,pending
+INV-0040,Vargas,2026-02-22,29078.93,BRL,pending
+INV-0041,Camargo,2026-01-19,35376.31,BRL,pending
+INV-0042,Castro,2026-02-04,2768.31,BRL,pending
+INV-0043,Silveira e Filhos,2026-01-16,11780.96,BRL,pending
+INV-0044,Montenegro Caldeira e Filhos,2026-01-19,14824.7,BRL,pending
+INV-0045,Cassiano Freitas S.A.,2026-02-12,4449.7,BRL,pending
+INV-0046,Peixoto Ltda.,2026-02-07,12023.15,BRL,pending
+INV-0047,Camargo Ltda.,2026-03-17,5499.57,BRL,pending
+INV-0048,da Costa,2025-12-27,14259.69,BRL,pending
+INV-0049,Nunes Barros S/A,2026-03-03,31966.38,BRL,pending
+INV-0050,Azevedo,2026-03-05,18559.19,BRL,pending

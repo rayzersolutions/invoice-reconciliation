@@ -1,0 +1,628 @@
+{
+  "generated_at": "2026-03-22T22:44:02.552112+00:00",
+  "total_records": 55,
+  "summary": {
+    "MATCH_EXACT": 15,
+    "DIVERGENCE_VALUE": 13,
+    "MATCH_TOLERANCE": 7,
+    "INVOICE_UNPAID": 15,
+    "PAYMENT_ORPHAN": 5
+  },
+  "details": {
+    "MATCH_EXACT": [
+      {
+        "invoice_id": "INV-0001",
+        "payment_id": "PAY-0001",
+        "invoice_amount": 32151.63,
+        "paid_amount": 32151.63,
+        "difference": 0.0,
+        "diff_pct": 0.0,
+        "category": "MATCH_EXACT",
+        "evidence": "Pagamento PAY-0001 de R$32151.63 corresponde exatamente à fatura INV-0001 de R$32151.63.",
+        "processed_at": "2026-03-22T22:44:02.539388+00:00"
+      },
+      {
+        "invoice_id": "INV-0004",
+        "payment_id": "PAY-0004",
+        "invoice_amount": 11548.93,
+        "paid_amount": 11548.93,
+        "difference": 0.0,
+        "diff_pct": 0.0,
+        "category": "MATCH_EXACT",
+        "evidence": "Pagamento PAY-0004 de R$11548.93 corresponde exatamente à fatura INV-0004 de R$11548.93.",
+        "processed_at": "2026-03-22T22:44:02.540391+00:00"
+      },
+      {
+        "invoice_id": "INV-0007",
+        "payment_id": "PAY-0006",
+        "invoice_amount": 44662.89,
+        "paid_amount": 44662.89,
+        "difference": 0.0,
+        "diff_pct": 0.0,
+        "category": "MATCH_EXACT",
+        "evidence": "Pagamento PAY-0006 de R$44662.89 corresponde exatamente à fatura INV-0007 de R$44662.89.",
+        "processed_at": "2026-03-22T22:44:02.541411+00:00"
+      },
+      {
+        "invoice_id": "INV-0008",
+        "payment_id": "PAY-0007",
+        "invoice_amount": 4803.47,
+        "paid_amount": 4803.47,
+        "difference": 0.0,
+        "diff_pct": 0.0,
+        "category": "MATCH_EXACT",
+        "evidence": "Pagamento PAY-0007 de R$4803.47 corresponde exatamente à fatura INV-0008 de R$4803.47.",
+        "processed_at": "2026-03-22T22:44:02.541411+00:00"
+      },
+      {
+        "invoice_id": "INV-0009",
+        "payment_id": "PAY-0008",
+        "invoice_amount": 21385.13,
+        "paid_amount": 21385.13,
+        "difference": 0.0,
+        "diff_pct": 0.0,
+        "category": "MATCH_EXACT",
+        "evidence": "Pagamento PAY-0008 de R$21385.13 corresponde exatamente à fatura INV-0009 de R$21385.13.",
+        "processed_at": "2026-03-22T22:44:02.541411+00:00"
+      },
+      {
+        "invoice_id": "INV-0011",
+        "payment_id": "PAY-0009",
+        "invoice_amount": 11322.58,
+        "paid_amount": 11322.58,
+        "difference": 0.0,
+        "diff_pct": 0.0,
+        "category": "MATCH_EXACT",
+        "evidence": "Pagamento PAY-0009 de R$11322.58 corresponde exatamente à fatura INV-0011 de R$11322.58.",
+        "processed_at": "2026-03-22T22:44:02.542413+00:00"
+      },
+      {
+        "invoice_id": "INV-0015",
+        "payment_id": "PAY-0012",
+        "invoice_amount": 32669.28,
+        "paid_amount": 32669.28,
+        "difference": 0.0,
+        "diff_pct": 0.0,
+        "category": "MATCH_EXACT",
+        "evidence": "Pagamento PAY-0012 de R$32669.28 corresponde exatamente à fatura INV-0015 de R$32669.28.",
+        "processed_at": "2026-03-22T22:44:02.542413+00:00"
+      },
+      {
+        "invoice_id": "INV-0016",
+        "payment_id": "PAY-0013",
+        "invoice_amount": 27474.6,
+        "paid_amount": 27474.6,
+        "difference": 0.0,
+        "diff_pct": 0.0,
+        "category": "MATCH_EXACT",
+        "evidence": "Pagamento PAY-0013 de R$27474.60 corresponde exatamente à fatura INV-0016 de R$27474.60.",
+        "processed_at": "2026-03-22T22:44:02.543416+00:00"
+      },
+      {
+        "invoice_id": "INV-0020",
+        "payment_id": "PAY-0015",
+        "invoice_amount": 821.69,
+        "paid_amount": 821.69,
+        "difference": 0.0,
+        "diff_pct": 0.0,
+        "category": "MATCH_EXACT",
+        "evidence": "Pagamento PAY-0015 de R$821.69 corresponde exatamente à fatura INV-0020 de R$821.69.",
+        "processed_at": "2026-03-22T22:44:02.543416+00:00"
+      },
+      {
+        "invoice_id": "INV-0023",
+        "payment_id": "PAY-0017",
+        "invoice_amount": 17342.4,
+        "paid_amount": 17342.4,
+        "difference": 0.0,
+        "diff_pct": 0.0,
+        "category": "MATCH_EXACT",
+        "evidence": "Pagamento PAY-0017 de R$17342.40 corresponde exatamente à fatura INV-0023 de R$17342.40.",
+        "processed_at": "2026-03-22T22:44:02.544500+00:00"
+      },
+      {
+        "invoice_id": "INV-0024",
+        "payment_id": "PAY-0018",
+        "invoice_amount": 8196.24,
+        "paid_amount": 8196.24,
+        "difference": 0.0,
+        "diff_pct": 0.0,
+        "category": "MATCH_EXACT",
+        "evidence": "Pagamento PAY-0018 de R$8196.24 corresponde exatamente à fatura INV-0024 de R$8196.24.",
+        "processed_at": "2026-03-22T22:44:02.544500+00:00"
+      },
+      {
+        "invoice_id": "INV-0026",
+        "payment_id": "PAY-0019",
+        "invoice_amount": 17161.43,
+        "paid_amount": 17161.43,
+        "difference": 0.0,
+        "diff_pct": 0.0,
+        "category": "MATCH_EXACT",
+        "evidence": "Pagamento PAY-0019 de R$17161.43 corresponde exatamente à fatura INV-0026 de R$17161.43.",
+        "processed_at": "2026-03-22T22:44:02.544500+00:00"
+      },
+      {
+        "invoice_id": "INV-0036",
+        "payment_id": "PAY-0026",
+        "invoice_amount": 27826.01,
+        "paid_amount": 27826.01,
+        "difference": 0.0,
+        "diff_pct": 0.0,
+        "category": "MATCH_EXACT",
+        "evidence": "Pagamento PAY-0026 de R$27826.01 corresponde exatamente à fatura INV-0036 de R$27826.01.",
+        "processed_at": "2026-03-22T22:44:02.547079+00:00"
+      },
+      {
+        "invoice_id": "INV-0045",
+        "payment_id": "PAY-0031",
+        "invoice_amount": 4449.7,
+        "paid_amount": 4449.7,
+        "difference": 0.0,
+        "diff_pct": 0.0,
+        "category": "MATCH_EXACT",
+        "evidence": "Pagamento PAY-0031 de R$4449.70 corresponde exatamente à fatura INV-0045 de R$4449.70.",
+        "processed_at": "2026-03-22T22:44:02.548096+00:00"
+      },
+      {
+        "invoice_id": "INV-0049",
+        "payment_id": "PAY-0034",
+        "invoice_amount": 31966.38,
+        "paid_amount": 31966.38,
+        "difference": 0.0,
+        "diff_pct": 0.0,
+        "category": "MATCH_EXACT",
+        "evidence": "Pagamento PAY-0034 de R$31966.38 corresponde exatamente à fatura INV-0049 de R$31966.38.",
+        "processed_at": "2026-03-22T22:44:02.549099+00:00"
+      }
+    ],
+    "DIVERGENCE_VALUE": [
+      {
+        "invoice_id": "INV-0002",
+        "payment_id": "PAY-0002",
+        "invoice_amount": 1738.03,
+        "paid_amount": 1634.61,
+        "difference": -103.42,
+        "diff_pct": 0.0595,
+        "category": "DIVERGENCE_VALUE",
+        "evidence": "DIVERGÊNCIA: Pagamento PAY-0002 de R$1634.61 difere R$103.42 (5.95%) da fatura INV-0002 de R$1738.03. Fora da tolerância de 2%.",
+        "processed_at": "2026-03-22T22:44:02.540391+00:00"
+      },
+      {
+        "invoice_id": "INV-0003",
+        "payment_id": "PAY-0003",
+        "invoice_amount": 14113.95,
+        "paid_amount": 12635.47,
+        "difference": -1478.48,
+        "diff_pct": 0.1048,
+        "category": "DIVERGENCE_VALUE",
+        "evidence": "DIVERGÊNCIA: Pagamento PAY-0003 de R$12635.47 difere R$1478.48 (10.48%) da fatura INV-0003 de R$14113.95. Fora da tolerância de 2%.",
+        "processed_at": "2026-03-22T22:44:02.540391+00:00"
+      },
+      {
+        "invoice_id": "INV-0012",
+        "payment_id": "PAY-0010",
+        "invoice_amount": 25515.09,
+        "paid_amount": 23766.16,
+        "difference": -1748.93,
+        "diff_pct": 0.0685,
+        "category": "DIVERGENCE_VALUE",
+        "evidence": "DIVERGÊNCIA: Pagamento PAY-0010 de R$23766.16 difere R$1748.93 (6.85%) da fatura INV-0012 de R$25515.09. Fora da tolerância de 2%.",
+        "processed_at": "2026-03-22T22:44:02.542413+00:00"
+      },
+      {
+        "invoice_id": "INV-0013",
+        "payment_id": "PAY-0011",
+        "invoice_amount": 1813.53,
+        "paid_amount": 1586.63,
+        "difference": -226.9,
+        "diff_pct": 0.1251,
+        "category": "DIVERGENCE_VALUE",
+        "evidence": "DIVERGÊNCIA: Pagamento PAY-0011 de R$1586.63 difere R$226.90 (12.51%) da fatura INV-0013 de R$1813.53. Fora da tolerância de 2%.",
+        "processed_at": "2026-03-22T22:44:02.542413+00:00"
+      },
+      {
+        "invoice_id": "INV-0018",
+        "payment_id": "PAY-0014",
+        "invoice_amount": 29668.65,
+        "paid_amount": 26336.5,
+        "difference": -3332.15,
+        "diff_pct": 0.1123,
+        "category": "DIVERGENCE_VALUE",
+        "evidence": "DIVERGÊNCIA: Pagamento PAY-0014 de R$26336.50 difere R$3332.15 (11.23%) da fatura INV-0018 de R$29668.65. Fora da tolerância de 2%.",
+        "processed_at": "2026-03-22T22:44:02.543416+00:00"
+      },
+      {
+        "invoice_id": "INV-0027",
+        "payment_id": "PAY-0020",
+        "invoice_amount": 5090.92,
+        "paid_amount": 4833.41,
+        "difference": -257.51,
+        "diff_pct": 0.0506,
+        "category": "DIVERGENCE_VALUE",
+        "evidence": "DIVERGÊNCIA: Pagamento PAY-0020 de R$4833.41 difere R$257.51 (5.06%) da fatura INV-0027 de R$5090.92. Fora da tolerância de 2%.",
+        "processed_at": "2026-03-22T22:44:02.545575+00:00"
+      },
+      {
+        "invoice_id": "INV-0028",
+        "payment_id": "PAY-0021",
+        "invoice_amount": 5287.46,
+        "paid_amount": 4912.67,
+        "difference": -374.79,
+        "diff_pct": 0.0709,
+        "category": "DIVERGENCE_VALUE",
+        "evidence": "DIVERGÊNCIA: Pagamento PAY-0021 de R$4912.67 difere R$374.79 (7.09%) da fatura INV-0028 de R$5287.46. Fora da tolerância de 2%.",
+        "processed_at": "2026-03-22T22:44:02.545575+00:00"
+      },
+      {
+        "invoice_id": "INV-0029",
+        "payment_id": "PAY-0022",
+        "invoice_amount": 42450.97,
+        "paid_amount": 34690.2,
+        "difference": -7760.77,
+        "diff_pct": 0.1828,
+        "category": "DIVERGENCE_VALUE",
+        "evidence": "DIVERGÊNCIA: Pagamento PAY-0022 de R$34690.20 difere R$7760.77 (18.28%) da fatura INV-0029 de R$42450.97. Fora da tolerância de 2%.",
+        "processed_at": "2026-03-22T22:44:02.545575+00:00"
+      },
+      {
+        "invoice_id": "INV-0034",
+        "payment_id": "PAY-0024",
+        "invoice_amount": 48669.23,
+        "paid_amount": 45329.45,
+        "difference": -3339.78,
+        "diff_pct": 0.0686,
+        "category": "DIVERGENCE_VALUE",
+        "evidence": "DIVERGÊNCIA: Pagamento PAY-0024 de R$45329.45 difere R$3339.78 (6.86%) da fatura INV-0034 de R$48669.23. Fora da tolerância de 2%.",
+        "processed_at": "2026-03-22T22:44:02.545575+00:00"
+      },
+      {
+        "invoice_id": "INV-0035",
+        "payment_id": "PAY-0025",
+        "invoice_amount": 19237.45,
+        "paid_amount": 17588.69,
+        "difference": -1648.76,
+        "diff_pct": 0.0857,
+        "category": "DIVERGENCE_VALUE",
+        "evidence": "DIVERGÊNCIA: Pagamento PAY-0025 de R$17588.69 difere R$1648.76 (8.57%) da fatura INV-0035 de R$19237.45. Fora da tolerância de 2%.",
+        "processed_at": "2026-03-22T22:44:02.547079+00:00"
+      },
+      {
+        "invoice_id": "INV-0038",
+        "payment_id": "PAY-0027",
+        "invoice_amount": 31116.73,
+        "paid_amount": 27262.91,
+        "difference": -3853.82,
+        "diff_pct": 0.1239,
+        "category": "DIVERGENCE_VALUE",
+        "evidence": "DIVERGÊNCIA: Pagamento PAY-0027 de R$27262.91 difere R$3853.82 (12.39%) da fatura INV-0038 de R$31116.73. Fora da tolerância de 2%.",
+        "processed_at": "2026-03-22T22:44:02.547079+00:00"
+      },
+      {
+        "invoice_id": "INV-0040",
+        "payment_id": "PAY-0029",
+        "invoice_amount": 29078.93,
+        "paid_amount": 27269.47,
+        "difference": -1809.46,
+        "diff_pct": 0.0622,
+        "category": "DIVERGENCE_VALUE",
+        "evidence": "DIVERGÊNCIA: Pagamento PAY-0029 de R$27269.47 difere R$1809.46 (6.22%) da fatura INV-0040 de R$29078.93. Fora da tolerância de 2%.",
+        "processed_at": "2026-03-22T22:44:02.548096+00:00"
+      },
+      {
+        "invoice_id": "INV-0046",
+        "payment_id": "PAY-0032",
+        "invoice_amount": 12023.15,
+        "paid_amount": 11326.32,
+        "difference": -696.83,
+        "diff_pct": 0.058,
+        "category": "DIVERGENCE_VALUE",
+        "evidence": "DIVERGÊNCIA: Pagamento PAY-0032 de R$11326.32 difere R$696.83 (5.80%) da fatura INV-0046 de R$12023.15. Fora da tolerância de 2%.",
+        "processed_at": "2026-03-22T22:44:02.549099+00:00"
+      }
+    ],
+    "MATCH_TOLERANCE": [
+      {
+        "invoice_id": "INV-0005",
+        "payment_id": "PAY-0005",
+        "invoice_amount": 36955.33,
+        "paid_amount": 36615.26,
+        "difference": -340.07,
+        "diff_pct": 0.0092,
+        "category": "MATCH_TOLERANCE",
+        "evidence": "Pagamento PAY-0005 de R$36615.26 difere R$340.07 (0.92%) da fatura INV-0005 de R$36955.33. Dentro da tolerância de 2%.",
+        "processed_at": "2026-03-22T22:44:02.541411+00:00"
+      },
+      {
+        "invoice_id": "INV-0022",
+        "payment_id": "PAY-0016",
+        "invoice_amount": 35057.9,
+        "paid_amount": 34484.23,
+        "difference": -573.67,
+        "diff_pct": 0.0164,
+        "category": "MATCH_TOLERANCE",
+        "evidence": "Pagamento PAY-0016 de R$34484.23 difere R$573.67 (1.64%) da fatura INV-0022 de R$35057.90. Dentro da tolerância de 2%.",
+        "processed_at": "2026-03-22T22:44:02.544500+00:00"
+      },
+      {
+        "invoice_id": "INV-0033",
+        "payment_id": "PAY-0023",
+        "invoice_amount": 27043.29,
+        "paid_amount": 26972.72,
+        "difference": -70.57,
+        "diff_pct": 0.0026,
+        "category": "MATCH_TOLERANCE",
+        "evidence": "Pagamento PAY-0023 de R$26972.72 difere R$70.57 (0.26%) da fatura INV-0033 de R$27043.29. Dentro da tolerância de 2%.",
+        "processed_at": "2026-03-22T22:44:02.545575+00:00"
+      },
+      {
+        "invoice_id": "INV-0039",
+        "payment_id": "PAY-0028",
+        "invoice_amount": 43154.49,
+        "paid_amount": 43607.63,
+        "difference": 453.14,
+        "diff_pct": 0.0105,
+        "category": "MATCH_TOLERANCE",
+        "evidence": "Pagamento PAY-0028 de R$43607.63 difere R$453.14 (1.05%) da fatura INV-0039 de R$43154.49. Dentro da tolerância de 2%.",
+        "processed_at": "2026-03-22T22:44:02.547079+00:00"
+      },
+      {
+        "invoice_id": "INV-0041",
+        "payment_id": "PAY-0030",
+        "invoice_amount": 35376.31,
+        "paid_amount": 34696.34,
+        "difference": -679.97,
+        "diff_pct": 0.0192,
+        "category": "MATCH_TOLERANCE",
+        "evidence": "Pagamento PAY-0030 de R$34696.34 difere R$679.97 (1.92%) da fatura INV-0041 de R$35376.31. Dentro da tolerância de 2%.",
+        "processed_at": "2026-03-22T22:44:02.548096+00:00"
+      },
+      {
+        "invoice_id": "INV-0047",
+        "payment_id": "PAY-0033",
+        "invoice_amount": 5499.57,
+        "paid_amount": 5569.09,
+        "difference": 69.52,
+        "diff_pct": 0.0126,
+        "category": "MATCH_TOLERANCE",
+        "evidence": "Pagamento PAY-0033 de R$5569.09 difere R$69.52 (1.26%) da fatura INV-0047 de R$5499.57. Dentro da tolerância de 2%.",
+        "processed_at": "2026-03-22T22:44:02.549099+00:00"
+      },
+      {
+        "invoice_id": "INV-0050",
+        "payment_id": "PAY-0035",
+        "invoice_amount": 18559.19,
+        "paid_amount": 18890.92,
+        "difference": 331.73,
+        "diff_pct": 0.0179,
+        "category": "MATCH_TOLERANCE",
+        "evidence": "Pagamento PAY-0035 de R$18890.92 difere R$331.73 (1.79%) da fatura INV-0050 de R$18559.19. Dentro da tolerância de 2%.",
+        "processed_at": "2026-03-22T22:44:02.549099+00:00"
+      }
+    ],
+    "INVOICE_UNPAID": [
+      {
+        "invoice_id": "INV-0006",
+        "payment_id": null,
+        "invoice_amount": 33996.62,
+        "paid_amount": null,
+        "difference": null,
+        "diff_pct": null,
+        "category": "INVOICE_UNPAID",
+        "evidence": "Fatura INV-0006 de R$33996.62 sem pagamento registrado.",
+        "processed_at": "2026-03-22T22:44:02.541411+00:00"
+      },
+      {
+        "invoice_id": "INV-0010",
+        "payment_id": null,
+        "invoice_amount": 1974.96,
+        "paid_amount": null,
+        "difference": null,
+        "diff_pct": null,
+        "category": "INVOICE_UNPAID",
+        "evidence": "Fatura INV-0010 de R$1974.96 sem pagamento registrado.",
+        "processed_at": "2026-03-22T22:44:02.541411+00:00"
+      },
+      {
+        "invoice_id": "INV-0014",
+        "payment_id": null,
+        "invoice_amount": 10342.46,
+        "paid_amount": null,
+        "difference": null,
+        "diff_pct": null,
+        "category": "INVOICE_UNPAID",
+        "evidence": "Fatura INV-0014 de R$10342.46 sem pagamento registrado.",
+        "processed_at": "2026-03-22T22:44:02.542413+00:00"
+      },
+      {
+        "invoice_id": "INV-0017",
+        "payment_id": null,
+        "invoice_amount": 11411.81,
+        "paid_amount": null,
+        "difference": null,
+        "diff_pct": null,
+        "category": "INVOICE_UNPAID",
+        "evidence": "Fatura INV-0017 de R$11411.81 sem pagamento registrado.",
+        "processed_at": "2026-03-22T22:44:02.543416+00:00"
+      },
+      {
+        "invoice_id": "INV-0019",
+        "payment_id": null,
+        "invoice_amount": 40566.81,
+        "paid_amount": null,
+        "difference": null,
+        "diff_pct": null,
+        "category": "INVOICE_UNPAID",
+        "evidence": "Fatura INV-0019 de R$40566.81 sem pagamento registrado.",
+        "processed_at": "2026-03-22T22:44:02.543416+00:00"
+      },
+      {
+        "invoice_id": "INV-0021",
+        "payment_id": null,
+        "invoice_amount": 40388.05,
+        "paid_amount": null,
+        "difference": null,
+        "diff_pct": null,
+        "category": "INVOICE_UNPAID",
+        "evidence": "Fatura INV-0021 de R$40388.05 sem pagamento registrado.",
+        "processed_at": "2026-03-22T22:44:02.543416+00:00"
+      },
+      {
+        "invoice_id": "INV-0025",
+        "payment_id": null,
+        "invoice_amount": 47882.05,
+        "paid_amount": null,
+        "difference": null,
+        "diff_pct": null,
+        "category": "INVOICE_UNPAID",
+        "evidence": "Fatura INV-0025 de R$47882.05 sem pagamento registrado.",
+        "processed_at": "2026-03-22T22:44:02.544500+00:00"
+      },
+      {
+        "invoice_id": "INV-0030",
+        "payment_id": null,
+        "invoice_amount": 30384.44,
+        "paid_amount": null,
+        "difference": null,
+        "diff_pct": null,
+        "category": "INVOICE_UNPAID",
+        "evidence": "Fatura INV-0030 de R$30384.44 sem pagamento registrado.",
+        "processed_at": "2026-03-22T22:44:02.545575+00:00"
+      },
+      {
+        "invoice_id": "INV-0031",
+        "payment_id": null,
+        "invoice_amount": 40452.85,
+        "paid_amount": null,
+        "difference": null,
+        "diff_pct": null,
+        "category": "INVOICE_UNPAID",
+        "evidence": "Fatura INV-0031 de R$40452.85 sem pagamento registrado.",
+        "processed_at": "2026-03-22T22:44:02.545575+00:00"
+      },
+      {
+        "invoice_id": "INV-0032",
+        "payment_id": null,
+        "invoice_amount": 36621.72,
+        "paid_amount": null,
+        "difference": null,
+        "diff_pct": null,
+        "category": "INVOICE_UNPAID",
+        "evidence": "Fatura INV-0032 de R$36621.72 sem pagamento registrado.",
+        "processed_at": "2026-03-22T22:44:02.545575+00:00"
+      },
+      {
+        "invoice_id": "INV-0037",
+        "payment_id": null,
+        "invoice_amount": 41555.53,
+        "paid_amount": null,
+        "difference": null,
+        "diff_pct": null,
+        "category": "INVOICE_UNPAID",
+        "evidence": "Fatura INV-0037 de R$41555.53 sem pagamento registrado.",
+        "processed_at": "2026-03-22T22:44:02.547079+00:00"
+      },
+      {
+        "invoice_id": "INV-0042",
+        "payment_id": null,
+        "invoice_amount": 2768.31,
+        "paid_amount": null,
+        "difference": null,
+        "diff_pct": null,
+        "category": "INVOICE_UNPAID",
+        "evidence": "Fatura INV-0042 de R$2768.31 sem pagamento registrado.",
+        "processed_at": "2026-03-22T22:44:02.548096+00:00"
+      },
+      {
+        "invoice_id": "INV-0043",
+        "payment_id": null,
+        "invoice_amount": 11780.96,
+        "paid_amount": null,
+        "difference": null,
+        "diff_pct": null,
+        "category": "INVOICE_UNPAID",
+        "evidence": "Fatura INV-0043 de R$11780.96 sem pagamento registrado.",
+        "processed_at": "2026-03-22T22:44:02.548096+00:00"
+      },
+      {
+        "invoice_id": "INV-0044",
+        "payment_id": null,
+        "invoice_amount": 14824.7,
+        "paid_amount": null,
+        "difference": null,
+        "diff_pct": null,
+        "category": "INVOICE_UNPAID",
+        "evidence": "Fatura INV-0044 de R$14824.70 sem pagamento registrado.",
+        "processed_at": "2026-03-22T22:44:02.548096+00:00"
+      },
+      {
+        "invoice_id": "INV-0048",
+        "payment_id": null,
+        "invoice_amount": 14259.69,
+        "paid_amount": null,
+        "difference": null,
+        "diff_pct": null,
+        "category": "INVOICE_UNPAID",
+        "evidence": "Fatura INV-0048 de R$14259.69 sem pagamento registrado.",
+        "processed_at": "2026-03-22T22:44:02.549099+00:00"
+      }
+    ],
+    "PAYMENT_ORPHAN": [
+      {
+        "invoice_id": null,
+        "payment_id": "PAY-ORPHAN-01",
+        "invoice_amount": null,
+        "paid_amount": 2068.71,
+        "difference": null,
+        "diff_pct": null,
+        "category": "PAYMENT_ORPHAN",
+        "evidence": "Pagamento PAY-ORPHAN-01 de R$2068.71 não possui fatura correspondente.",
+        "processed_at": "2026-03-22T22:44:02.550105+00:00"
+      },
+      {
+        "invoice_id": null,
+        "payment_id": "PAY-ORPHAN-02",
+        "invoice_amount": null,
+        "paid_amount": 5512.9,
+        "difference": null,
+        "diff_pct": null,
+        "category": "PAYMENT_ORPHAN",
+        "evidence": "Pagamento PAY-ORPHAN-02 de R$5512.90 não possui fatura correspondente.",
+        "processed_at": "2026-03-22T22:44:02.550105+00:00"
+      },
+      {
+        "invoice_id": null,
+        "payment_id": "PAY-ORPHAN-03",
+        "invoice_amount": null,
+        "paid_amount": 6262.64,
+        "difference": null,
+        "diff_pct": null,
+        "category": "PAYMENT_ORPHAN",
+        "evidence": "Pagamento PAY-ORPHAN-03 de R$6262.64 não possui fatura correspondente.",
+        "processed_at": "2026-03-22T22:44:02.550105+00:00"
+      },
+      {
+        "invoice_id": null,
+        "payment_id": "PAY-ORPHAN-04",
+        "invoice_amount": null,
+        "paid_amount": 9661.45,
+        "difference": null,
+        "diff_pct": null,
+        "category": "PAYMENT_ORPHAN",
+        "evidence": "Pagamento PAY-ORPHAN-04 de R$9661.45 não possui fatura correspondente.",
+        "processed_at": "2026-03-22T22:44:02.550105+00:00"
+      },
+      {
+        "invoice_id": null,
+        "payment_id": "PAY-ORPHAN-05",
+        "invoice_amount": null,
+        "paid_amount": 9324.68,
+        "difference": null,
+        "diff_pct": null,
+        "category": "PAYMENT_ORPHAN",
+        "evidence": "Pagamento PAY-ORPHAN-05 de R$9324.68 não possui fatura correspondente.",
+        "processed_at": "2026-03-22T22:44:02.550105+00:00"
+      }
+    ]
+  }
+}

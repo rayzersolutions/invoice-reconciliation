@@ -1,0 +1,26 @@
+# Ambiente virtual — nunca sobe ao GitHub
+# Cada pessoa cria o próprio venv com pip install -r requirements.txt
+venv/
+
+# Arquivos gerados automaticamente pelo Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Arquivos gerados pelo VS Code
+.vscode/
+
+# Dados de input — contêm dados fictícios gerados localmente
+# Em projetos reais conteriam dados sensíveis de clientes
+data/input/
+
+# Dados de output — gerados pela execução do programa
+# Não faz sentido versionar arquivos gerados automaticamente
+data/output/
+
+# Arquivos de sistema do Windows
+Thumbs.db
+desktop.ini
+
+# Arquivos de sistema do macOS
+.DS_Store
